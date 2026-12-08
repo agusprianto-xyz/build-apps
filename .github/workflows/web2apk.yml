@@ -34,7 +34,7 @@ jobs:
         run: |
           APP_NAME="${{ github.event.inputs.app_name }}"
           PKG=$(echo "$APP_NAME" | tr '[:upper:]' '[:lower:]' | tr ' ' '_' | tr -cd '[:alnum:]_')
-          flutter create --org com.webapk --project-name "$PKG" myapp
+          flutter create --org com.vaeltrixlabs --project-name "$PKG" myapp
 
       - name: Add Assets and Dependencies
         run: |
